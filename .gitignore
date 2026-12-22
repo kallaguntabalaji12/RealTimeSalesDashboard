@@ -1,9 +1,0 @@
-# Standard ignores for local temp and editor files
-.DS_Store
-Thumbs.db
-*.tmp
-*.log
-.vscode/
-.idea/
-__pycache__/
-*.swp
